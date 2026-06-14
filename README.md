@@ -40,7 +40,7 @@ Centralized platform for students to access notes, updates, and academic resourc
 ---
 
 ## 📫 Connect with Me
-- 📧 Email: your-email@example.com  
+- 📧 Email: dinarrrofficials@gmail.com  
 - 🔗 GitHub: https://github.com/din-arr  
 
 ---
