@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:dinarrrofficials@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="mailto:connect.dinarp@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/din-arr?tab=repositories">Projects</a> &nbsp;·&nbsp;
   <a href="https://github.com/din-arr?tab=overview">Open-source activity</a>
 </p>
