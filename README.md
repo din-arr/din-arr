@@ -53,7 +53,7 @@ I'm a computer science undergraduate interested in building reliable software, s
 | LeetCode | Knight · peak rating 1784 |
 
 - Solved **1,500+ problems** across competitive programming platforms.
-- **Flipkart GRID 7.0** semi-finalist and **Flipkart GWC 7.0** scholar.
+- **Flipkart GRID 7.0 and 8.0** semi-finalist and **Flipkart GWC 7.0** scholar.
 - **GSSoC'25 Mentor** and **Codess.Cafe Mentee**.
 
 ## Open source & research
